@@ -96,7 +96,7 @@ def main():
         "updated": datetime.now(timezone.utc).isoformat(),
         "sources_ok": ok,
         "sources_total": len(FEEDS),
-        "items": all_items[:50],
+        "items": all_items[:100],
     }
     with open("news.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
