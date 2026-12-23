@@ -4,7 +4,12 @@ const NEWS_FEEDS = [
   { name: 'The Hacker News', url: 'https://feeds.feedburner.com/TheHackersNews' },
   { name: 'BleepingComputer', url: 'https://www.bleepingcomputer.com/feed/' },
   { name: 'Krebs on Security', url: 'https://krebsonsecurity.com/feed/' },
-  { name: 'CyberPress', url: 'https://cyberpress.org/feed/' }
+  { name: 'CyberPress', url: 'https://cyberpress.org/feed/' },
+  { name: 'Dark Reading', url: 'https://www.darkreading.com/rss.xml' },
+  { name: 'SecurityWeek', url: 'https://www.securityweek.com/feed/' },
+  { name: 'The Record', url: 'https://therecord.media/feed' },
+  { name: 'Help Net Security', url: 'https://www.helpnetsecurity.com/feed/' },
+  { name: 'Infosecurity Magazine', url: 'https://www.infosecurity-magazine.com/rss/news/' }
 ];
 
 const CISA_KEV_URL = 'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json';
