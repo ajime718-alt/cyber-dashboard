@@ -1,0 +1,19 @@
+{
+  "name": "Cyber Security Dashboard ខ្មែរ",
+  "short_name": "CyberKH",
+  "description": "Dashboard តាមដានព័ត៌មាន Cyber Security សកលលោកជាភាសាខ្មែរ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0e27",
+  "theme_color": "#0a0e27",
+  "orientation": "portrait",
+  "lang": "km",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230a0e27'/><text y='.9em' x='.1em' font-size='80'>🛡️</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
