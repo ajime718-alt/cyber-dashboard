@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:01:45.656668+00:00",
+  "updated": "2026-12-23T23:00:06.100717+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
@@ -352,6 +352,321 @@
       "pubDate": "2026-12-23T06:47:22+00:00",
       "description": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
       "source": "SecurityWeek"
+    },
+    {
+      "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/ghosts-free-npc-framework/",
+      "pubDate": "2026-12-23T06:30:17+00:00",
+      "description": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a free, open-source framework that fills a computer network with simulated people. Carnegie Mellon University’s Software Engineering Institute built it for cyber training, exercises, and research. Its fake users work in Office applic",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "A 90-day plan for securing enterprise AI",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/securing-enterprise-ai-video/",
+      "pubDate": "2026-12-23T06:00:30+00:00",
+      "description": "In this Help Net Security video, Ben Pietrabella, President of AI-Z Group, talks about securing enterprise AI already in use. Employees use chat assistants, developers use coding assistants, and teams connect agents to company systems, often before anyone asks security. Pietrabella covers four parts",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
+      "pubDate": "2026-12-23T05:30:12+00:00",
+      "description": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 tec",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "They had backups, but 54% got only part of their data back",
+      "link": "https://www.helpnetsecurity.com/2026/12/23/data-backup-recovery/",
+      "pubDate": "2026-12-23T05:00:01+00:00",
+      "description": "Backups let down 60% of the U.S. organizations Apricorn surveyed this year. When they went to restore their data, some or all of it didn’t come back. Last year, that figure was 21%. Apricorn, which sells encrypted external drives, questioned 400 IT security decision makers across the U.S. and UK. Am",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "pubDate": "2026-12-22T22:32:06+00:00",
+      "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "pubDate": "2026-12-22T22:27:55+00:00",
+      "description": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "pubDate": "2026-12-22T21:30:16+00:00",
+      "description": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "pubDate": "2026-12-22T19:22:06+00:00",
+      "description": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "pubDate": "2026-12-22T16:33:51+00:00",
+      "description": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+      "link": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+      "pubDate": "2026-12-22T15:00:00+00:00",
+      "description": "One operator's skimmer moved card data over WebRTC, out of sight of request logs and CSP rules",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+      "link": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/",
+      "pubDate": "2026-12-22T14:48:47+00:00",
+      "description": "The founder of a dark web drug market that took more than two million orders in under three years has been sentenced to nine years in prison in Germany and ordered to give up about €176 million in criminal proceeds. The site, Archetyp Market, was shut down by police in June 2025. “Archetyp Market op",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Game Over: Continue?",
+      "link": "https://www.securityweek.com/game-over-continue/",
+      "pubDate": "2026-12-22T14:30:00+00:00",
+      "description": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+      "link": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+      "pubDate": "2026-12-22T14:00:00+00:00",
+      "description": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "pubDate": "2026-12-22T13:47:29+00:00",
+      "description": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "pubDate": "2026-12-22T13:33:46+00:00",
+      "description": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "pubDate": "2026-12-22T12:26:58+00:00",
+      "description": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Windows Updates Left Unpatched Weeks After Release",
+      "link": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
+      "pubDate": "2026-12-22T10:05:00+00:00",
+      "description": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
+      "link": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
+      "pubDate": "2026-12-22T09:15:00+00:00",
+      "description": "The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "pubDate": "2026-12-21T23:18:38+00:00",
+      "description": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "pubDate": "2026-12-21T23:05:56+00:00",
+      "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "pubDate": "2026-12-21T21:48:37+00:00",
+      "description": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
+      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
+      "pubDate": "2026-12-21T19:31:58+00:00",
+      "description": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Eurostar Warns Travelers of Scams After Supplier App Incident",
+      "link": "https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/",
+      "pubDate": "2026-12-21T16:00:00+00:00",
+      "description": "Eurostar ruled out payment, passport and password data but did not name the supplier or app",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "How SelectQuote Turned Compliance Into Better Access Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+      "pubDate": "2026-12-21T15:27:39+00:00",
+      "description": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Fake IT Support Call Precedes Mass SharePoint Download",
+      "link": "https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/",
+      "pubDate": "2026-12-21T15:00:00+00:00",
+      "description": "Bulk SharePoint downloads ran under an account targeted in a fake IT support call on Teams",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "pubDate": "2026-12-16T03:00:29+00:00",
+      "description": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusions, and that cybercr",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "pubDate": "2026-12-11T13:07:34+00:00",
+      "description": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+      "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
+      "pubDate": "2026-12-09T00:42:14+00:00",
+      "description": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from v",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Lawmakers Probe Data Security at ID Verification Firms",
+      "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "pubDate": "2026-12-02T15:17:48+00:00",
+      "description": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
+      "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "pubDate": "2026-11-21T00:36:39+00:00",
+      "description": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers ",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
+      "link": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
+      "pubDate": "2026-11-18T02:52:04+00:00",
+      "description": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw ",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Who Runs the Ransomware Group Qilin?",
+      "link": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
+      "pubDate": "2026-11-11T18:06:01+00:00",
+      "description": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made a few key missteps over ",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "link": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "pubDate": "2026-11-10T21:55:03+00:00",
+      "description": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook -- and comes amid important s",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Want to Rent an Internet Address at the White House?",
+      "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
+      "pubDate": "2026-11-05T04:36:17+00:00",
+      "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was g",
+      "source": "Krebs on Security"
+    },
+    {
+      "title": "Student Loan Breach Exposes 2.5M Records",
+      "link": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
+      "pubDate": "2022-08-31T12:57:48+00:00",
+      "description": "2.5 million people were affected, in a breach that could spell more trouble down the line.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Watering Hole Attacks Push ScanBox Keylogger",
+      "link": "https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/",
+      "pubDate": "2022-08-30T16:00:43+00:00",
+      "description": "Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms",
+      "link": "https://threatpost.com/0ktapus-victimize-130-firms/180487/",
+      "pubDate": "2022-08-29T14:56:19+00:00",
+      "description": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Ransomware Attacks are on the Rise",
+      "link": "https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/",
+      "pubDate": "2022-08-26T16:44:27+00:00",
+      "description": "Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Cybercriminals Are Selling Access to Chinese Surveillance Cameras",
+      "link": "https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/",
+      "pubDate": "2022-08-25T18:47:15+00:00",
+      "description": "Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Twitter Whistleblower Complaint: The TL;DR Version",
+      "link": "https://threatpost.com/twitter-whistleblower-tldr-version/180472/",
+      "pubDate": "2022-08-24T14:17:04+00:00",
+      "description": "Twitter is blasted for security and privacy lapses by the company’s former head of security who alleges the social media giant’s actions amount to a national security risk.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Firewall Bug Under Active Attack Triggers CISA Warning",
+      "link": "https://threatpost.com/firewall-bug-under-active-attack-cisa-warning/180467/",
+      "pubDate": "2022-08-23T13:19:58+00:00",
+      "description": "CISA is warning that Palo Alto Networks’ PAN-OS is under active attack and needs to be patched ASAP.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Fake Reservation Links Prey on Weary Travelers",
+      "link": "https://threatpost.com/reservation-links-prey-on-travelers/180462/",
+      "pubDate": "2022-08-22T13:59:06+00:00",
+      "description": "Fake travel reservations are exacting more pain from the travel weary, already dealing with the misery of canceled flights and overbooked hotels.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "iPhone Users Urged to Update to Patch 2 Zero-Days",
+      "link": "https://threatpost.com/iphone-users-urged-to-update-to-patch-2-zero-days-under-attack/180448/",
+      "pubDate": "2022-08-19T15:25:56+00:00",
+      "description": "Separate fixes to macOS and iOS patch respective flaws in the kernel and WebKit that can allow threat actors to take over devices and are under attack.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "Google Patches Chrome’s Fifth Zero-Day of the Year",
+      "link": "https://threatpost.com/google-patches-chromes-fifth-zero-day-of-the-year/180432/",
+      "pubDate": "2022-08-18T14:31:38+00:00",
+      "description": "An insufficient validation input flaw, one of 11 patched in an update this week, could allow for arbitrary code execution and is under active attack.",
+      "source": "Threatpost"
+    },
+    {
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "pubDate": "",
+      "description": "",
+      "source": "Dark Reading"
     }
   ]
 }
