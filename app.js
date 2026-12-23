@@ -31,22 +31,40 @@ function stripHtml(html) {
 }
 
 // ===== ទាញ RSS តាម Proxy (ដើម្បីជៀសវាង CORS) =====
-async function fetchRSS(feedUrl) {
-  const proxy = 'https://api.allorigins.win/raw?url=';
-  const res = await fetch(proxy + encodeURIComponent(feedUrl));
-  if (!res.ok) throw new Error('RSS fetch failed');
-  const text = await res.text();
-  const parser = new DOMParser();
-  const xml = parser.parseFromString(text, 'text/xml');
-  const items = xml.querySelectorAll('item');
-  return Array.from(items).map(item => ({
-    title: stripHtml(item.querySelector('title')?.textContent || 'គ្មានចំណងជើង'),
-    link: item.querySelector('link')?.textContent || '#',
-    pubDate: item.querySelector('pubDate')?.textContent || '',
-    description: stripHtml(item.querySelector('description')?.textContent || '').slice(0, 120)
-  }));
+const PROXIES = [
+  url => 'https://proxy.corsfix.com/?' + url,
+  url => 'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(url),
+  url => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(url)
+];
+async function fetchWithTimeout(url, ms = 10000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), ms);
+  try { return await fetch(url, { signal: controller.signal }); }
+  finally { clearTimeout(timer); }
 }
-
+async function fetchRSS(feedUrl) {
+  let lastError;
+  for (const proxy of PROXIES) {
+    try {
+      const res = await fetchWithTimeout(proxy(feedUrl));
+      if (!res.ok) throw new Error('RSS fetch failed: ' + res.status);
+      const text = await res.text();
+      const parser = new DOMParser();
+      const xml = parser.parseFromString(text, 'text/xml');
+      const items = xml.querySelectorAll('item');
+      if (!items.length) throw new Error('RSS data empty');
+      return Array.from(items).map(item => ({
+        title: stripHtml(item.querySelector('title')?.textContent || 'គ្មានចំណងជើង'),
+        link: item.querySelector('link')?.textContent || '#',
+        pubDate: item.querySelector('pubDate')?.textContent || '',
+        description: stripHtml(item.querySelector('description')?.textContent || '').slice(0, 120)
+      }));
+    } catch (err) {
+      lastError = err;
+    }
+  }
+  throw lastError || new Error('RSS fetch failed');
+}  
 // ===== ប្រមូលព័ត៌មានពីគ្រប់ប្រភព =====
 async function fetchAllNews() {
   const results = await Promise.allSettled(
