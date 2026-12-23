@@ -1,10 +1,10 @@
-const CACHE_NAME = 'cyber-dashboard-v1';
+const CACHE_NAME = 'cyber-dashboard-v2';
 const ASSETS = [
-  '/',
-  '/index.html',
-  '/style.css',
-  '/app.js',
-  '/manifest.json'
+  './',
+  './index.html',
+  './style.css',
+  './app.js',
+  './manifest.json'
 ];
 
 // Install: cache app shell
