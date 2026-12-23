@@ -3,7 +3,8 @@ const NEWS_FEEDS = [
   { name: 'Threatpost', url: 'https://threatpost.com/feed/' },
   { name: 'The Hacker News', url: 'https://feeds.feedburner.com/TheHackersNews' },
   { name: 'BleepingComputer', url: 'https://www.bleepingcomputer.com/feed/' },
-  { name: 'Krebs on Security', url: 'https://krebsonsecurity.com/feed/' }
+  { name: 'Krebs on Security', url: 'https://krebsonsecurity.com/feed/' },
+  { name: 'CyberPress', url: 'https://cyberpress.org/feed/' }
 ];
 
 const CISA_KEV_URL = 'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json';
