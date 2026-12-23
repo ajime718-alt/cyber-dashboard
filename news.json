@@ -1,14 +1,28 @@
 {
-  "updated": "2026-12-23T18:03:45.399421+00:00",
+  "updated": "2026-12-23T19:22:41.386357+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "pubDate": "2026-12-23T18:33:14+00:00",
+      "description": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "pubDate": "2026-12-23T17:40:49+00:00",
       "description": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "pubDate": "2026-12-23T17:05:31+00:00",
+      "description": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+      "source": "Dark Reading"
     },
     {
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -338,20 +352,6 @@
       "pubDate": "2026-12-22T22:32:06+00:00",
       "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
-      "pubDate": "2026-12-22T22:27:55+00:00",
-      "description": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-      "source": "Dark Reading"
-    },
-    {
-      "title": "Identity Security 2027: Four Predictions and Recommendations",
-      "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
-      "pubDate": "2026-12-22T21:30:16+00:00",
-      "description": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-      "source": "Dark Reading"
     }
   ]
 }
