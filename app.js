@@ -80,12 +80,16 @@ async function fetchRSS(feedUrl) {
 }  
 // ===== ប្រមូលព័ត៌មានពីគ្រប់ប្រភព =====
 async function fetchAllNews() {
-  const results = await Promise.allSettled(
-    NEWS_FEEDS.map(async (feed) => {
-      const items = await fetchRSS(feed.url);
-      return items.map(item => ({ ...item, source: feed.name }));
-    })
-  );
+  const results = [];
+  for (let i = 0; i < NEWS_FEEDS.length; i += 3) {
+    const batch = NEWS_FEEDS.slice(i, i + 3);
+    results.push(...await Promise.allSettled(
+      batch.map(async (feed) => {
+        const items = await fetchRSS(feed.url);
+        return items.map((item) => ({ ...item, source: feed.name }));
+      })
+    ));
+  }
 
   let all = [];
   let ok = 0;
