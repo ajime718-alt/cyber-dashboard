@@ -43,6 +43,20 @@ async function fetchWithTimeout(url, ms = 10000) {
 }
 async function fetchRSS(feedUrl) {
   let lastError;
+  try {
+    const res = await fetchWithTimeout('https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(feedUrl));
+    if (!res.ok) throw new Error('rss2json failed: ' + res.status);
+    const data = await res.json();
+    if (data.status !== 'ok' || !data.items || !data.items.length) throw new Error('rss2json data empty');
+    return data.items.map(item => ({
+      title: stripHtml(item.title || 'គ្មានចំណងជើង'),
+      link: item.link || '#',
+      pubDate: item.pubDate || '',
+      description: stripHtml(item.description || '').slice(0, 120)
+    }));
+  } catch (err) {
+    lastError = err;
+  }
   for (const proxy of PROXIES) {
     try {
       const res = await fetchWithTimeout(proxy(feedUrl));
