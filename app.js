@@ -12,7 +12,6 @@ const NEWS_FEEDS = [
   { name: 'Infosecurity Magazine', url: 'https://www.infosecurity-magazine.com/rss/news/' }
 ];
 
-const CISA_KEV_URL = 'https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json';
 
 // ===== ឧបករណ៍ជំនួយ =====
 function formatDate(dateStr) {
@@ -104,55 +103,14 @@ function renderNews(news) {
   `).join('');
 }
 
-// ===== CISA KEV =====
-async function fetchKEV() {
-  const urls = [...PROXIES.map(proxy => proxy(CISA_KEV_URL)), CISA_KEV_URL];
-  let lastError;
-  for (const url of urls) {
-    try {
-      const res = await fetchWithTimeout(url, 15000);
-      if (!res.ok) throw new Error('KEV fetch failed: ' + res.status);
-      const data = await res.json();
-      const vulns = data.vulnerabilities || [];
-      if (!vulns.length) throw new Error('KEV data empty');
-      vulns.sort((a, b) => new Date(b.dateAdded) - new Date(a.dateAdded));
-      return vulns.slice(0, 5);
-    } catch (err) {
-      lastError = err;
-    }
-  }
-  throw lastError || new Error('KEV fetch failed');
-}
-
-function renderKEV(vulns) {
-  const container = document.getElementById('kev-list');
-  if (!vulns.length) {
-    container.innerHTML = '<div class="loading">មិនមានទិន្នន័យ KEV</div>';
-    return;
-  }
-
-  container.innerHTML = vulns.map(v => `
-    <div class="kev-card">
-      <div class="cve-id">${v.cveID || 'N/A'}</div>
-      <div class="kev-desc">${v.vulnerabilityName || v.shortDescription || 'គ្មានពិពណ៌នា'}</div>
-      <div class="kev-desc">បន្ថែម៖ ${formatDate(v.dateAdded)}</div>
-    </div>
-  `).join('');
-}
-
-// ===== ធ្វើបច្ចុប្បន្នភាពទាំងអស់ =====
 async function refreshAll() {
   const updatedEl = document.getElementById('last-updated');
   updatedEl.textContent = 'កំពុងធ្វើបច្ចុប្បន្នភាព...';
 
   try {
-    const [news, kev] = await Promise.all([
-      fetchAllNews().catch(() => []),
-      fetchKEV().catch(() => [])
-    ]);
+const news = await fetchAllNews().catch(() => []);
 
     renderNews(news);
-    renderKEV(kev);
 
     updatedEl.textContent = `ធ្វើបច្ចុប្បន្នភាព៖ ${new Date().toLocaleTimeString('km-KH')}`;
   } catch (err) {
