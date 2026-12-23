@@ -1,4 +1,4 @@
-const CACHE_NAME = 'cyber-dashboard-v3';
+const CACHE_NAME = 'cyber-dashboard-v4';
 const ASSETS = [
   './',
   './index.html',
@@ -25,27 +25,20 @@ self.addEventListener('activate', event => {
   self.clients.claim();
 });
 
-// Fetch: network-first for API/RSS, cache-first for static assets
+// Fetch: cross-origin straight to network; same-origin network-first, cache fallback
 self.addEventListener('fetch', event => {
   const { request } = event;
   const url = new URL(request.url);
-
-  // API/RSS → network first, fallback cache
-  if (url.pathname.includes('api.') || url.pathname.includes('cisa.gov') || url.pathname.includes('feed')) {
-    event.respondWith(
-      fetch(request)
-        .then(res => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
-          return res;
-        })
-        .catch(() => caches.match(request))
-    );
+  if (url.origin !== self.location.origin) {
     return;
   }
-
-  // Static assets → cache first
   event.respondWith(
-    caches.match(request).then(cached => cached || fetch(request))
+    fetch(request)
+      .then(response => {
+        const clone = response.clone();
+        caches.open(CACHE_NAME).then(cache => cache.put(request, clone));
+        return response;
+      })
+      .catch(() => caches.match(request))
   );
 });
