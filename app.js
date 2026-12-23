@@ -74,14 +74,15 @@ async function fetchAllNews() {
   );
 
   let all = [];
+  let ok = 0;
   results.forEach(r => {
-    if (r.status === 'fulfilled') all = all.concat(r.value);
+    if (r.status === 'fulfilled') { ok++; all = all.concat(r.value); }
   });
 
   // តម្រៀបតាមកាលបរិច្ឆេទ (ថ្មីបំផុតមុន)
   all.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
 
-  return all.slice(0, 5); // Top 5
+  return { items: all.slice(0, 5), ok }; // Top 5
 }
 
 // ===== បង្ហាញព័ត៌មាន =====
@@ -108,11 +109,11 @@ async function refreshAll() {
   updatedEl.textContent = 'កំពុងធ្វើបច្ចុប្បន្នភាព...';
 
   try {
-const news = await fetchAllNews().catch(() => []);
+const { items: news, ok } = await fetchAllNews().catch(() => ({ items: [], ok: 0 }));
 
     renderNews(news);
 
-    updatedEl.textContent = `ធ្វើបច្ចុប្បន្នភាព៖ ${new Date().toLocaleTimeString('km-KH')}`;
+    updatedEl.textContent = ok > 0 ? 'បានធ្វើបច្ចុប្បន្នភាព ' + new Date().toLocaleTimeString('km-KH') + ' • ប្រភព ' + ok + '/' + NEWS_FEEDS.length : 'មានបញ្ហាក្នុងការទាញទិន្នន័យ';
   } catch (err) {
     updatedEl.textContent = 'មានបញ្ហាក្នុងការទាញទិន្នន័យ';
   }
