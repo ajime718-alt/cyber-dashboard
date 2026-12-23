@@ -84,7 +84,7 @@ async function fetchAllNews() {
     const res = await fetchWithTimeout('./news.json', 10000);
     if (res.ok) {
       const data = await res.json();
-      if (data.items && data.items.length) return { items: data.items, ok: data.sources_ok };
+      if (data.items && data.items.length) return { items: data.items.slice(0, 5), ok: data.sources_ok };
     }
   } catch (e) { /* fall through to proxy fetching */ }
   const results = [];
