@@ -82,13 +82,26 @@ function renderNews(news) {
 
 // ===== CISA KEV =====
 async function fetchKEV() {
-  const res = await fetch(CISA_KEV_URL);
-  if (!res.ok) throw new Error('KEV fetch failed');
-  const data = await res.json();
-  const vulns = data.vulnerabilities || [];
-  // យក 5 ថ្មីបំផុតតាម dateAdded
-  vulns.sort((a, b) => new Date(b.dateAdded) - new Date(a.dateAdded));
-  return vulns.slice(0, 5);
+  const urls = [
+    'https://api.allorigins.win/raw?url=' + encodeURIComponent(CISA_KEV_URL),
+    'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(CISA_KEV_URL),
+    CISA_KEV_URL
+  ];
+  let lastError;
+  for (const url of urls) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error('KEV fetch failed: ' + res.status);
+      const data = await res.json();
+      const vulns = data.vulnerabilities || [];
+      if (!vulns.length) throw new Error('KEV data empty');
+      vulns.sort((a, b) => new Date(b.dateAdded) - new Date(a.dateAdded));
+      return vulns.slice(0, 5);
+    } catch (err) {
+      lastError = err;
+    }
+  }
+  throw lastError || new Error('KEV fetch failed');
 }
 
 function renderKEV(vulns) {
