@@ -84,7 +84,7 @@ async function fetchAllNews() {
     const res = await fetchWithTimeout('./news.json', 10000);
     if (res.ok) {
       const data = await res.json();
-      if (data.items && data.items.length) return { items: data.items.slice(0, 5), ok: data.sources_ok };
+      if (data.items && data.items.length) return { items: data.items, ok: data.sources_ok };
     }
   } catch (e) { /* fall through to proxy fetching */ }
   const results = [];
@@ -107,7 +107,7 @@ async function fetchAllNews() {
   // តម្រៀបតាមកាលបរិច្ឆេទ (ថ្មីបំផុតមុន)
   all.sort((a, b) => new Date(b.pubDate) - new Date(a.pubDate));
 
-  return { items: all.slice(0, 5), ok }; // Top 5
+  return { items: all, ok }; // Top 5
 }
 
 // ===== បង្ហាញព័ត៌មាន =====
