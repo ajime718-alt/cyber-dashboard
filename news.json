@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-23T16:13:25.903967+00:00",
+  "updated": "2026-12-23T17:14:37.589811+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "link": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "pubDate": "2026-12-23T16:50:51+00:00",
+      "description": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp ac",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Fidelity becomes latest UK investment platform to report data breach",
+      "link": "https://therecord.media/fidelity-uk-investment-platform-data-breach",
+      "pubDate": "2026-12-23T16:30:00+00:00",
+      "description": "The British arm of Fidelity International joins Hargreaves Lansdown and AJ Bell amid an outbreak of cyber incidents against U.K. investment platforms in the run-up to Christmas.",
+      "source": "The Record"
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "pubDate": "2026-12-23T16:09:00+00:00",
+      "description": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations th",
+      "source": "The Hacker News"
+    },
     {
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
       "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
@@ -235,13 +256,6 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
-      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
-      "pubDate": "2026-12-23T08:21:46+00:00",
-      "description": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresse",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Critical Adobe AEM Vulnerability Enables Attackers to Execute Arbitrary Code Without User Interaction",
       "link": "https://cyberpress.org/critical-adobe-aem-vulnerability/",
       "pubDate": "2026-12-23T08:13:06+00:00",
@@ -254,13 +268,6 @@
       "pubDate": "2026-12-23T08:08:56+00:00",
       "description": "As AI makes cyberattacks faster, cheaper, and more adaptive, security teams face a growing challenge: defending against threats that can move through the attack lifecycle faster than traditional security operations can respond. Agentic attackers can reason, adjust their strategies, and exploit weakn",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
-      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
-      "pubDate": "2026-12-23T08:06:55+00:00",
-      "description": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing the stolen credentials alone can leave the attackers a way b",
-      "source": "The Hacker News"
     },
     {
       "title": "Choosing a Healthcare Firewall in 2027: 10 Leading NGFWs",
@@ -345,13 +352,6 @@
       "pubDate": "2026-12-22T21:25:12+00:00",
       "description": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-      "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
-      "pubDate": "2026-12-22T19:22:06+00:00",
-      "description": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-      "source": "Dark Reading"
     }
   ]
 }
