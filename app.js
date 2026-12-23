@@ -106,15 +106,11 @@ function renderNews(news) {
 
 // ===== CISA KEV =====
 async function fetchKEV() {
-  const urls = [
-    'https://api.allorigins.win/raw?url=' + encodeURIComponent(CISA_KEV_URL),
-    'https://api.codetabs.com/v1/proxy?quest=' + encodeURIComponent(CISA_KEV_URL),
-    CISA_KEV_URL
-  ];
+  const urls = [...PROXIES.map(proxy => proxy(CISA_KEV_URL)), CISA_KEV_URL];
   let lastError;
   for (const url of urls) {
     try {
-      const res = await fetch(url);
+      const res = await fetchWithTimeout(url, 15000);
       if (!res.ok) throw new Error('KEV fetch failed: ' + res.status);
       const data = await res.json();
       const vulns = data.vulnerabilities || [];
