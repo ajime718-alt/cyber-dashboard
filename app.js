@@ -1,6 +1,6 @@
 // ===== ការកំណត់ =====
 const NEWS_FEEDS = [
-  { name: 'Threatpost', url: 'https://threatpost.com/feed/' },
+  { name: 'CyberScoop', url: 'https://cyberscoop.com/feed/' },
   { name: 'The Hacker News', url: 'https://feeds.feedburner.com/TheHackersNews' },
   { name: 'BleepingComputer', url: 'https://www.bleepingcomputer.com/feed/' },
   { name: 'Krebs on Security', url: 'https://krebsonsecurity.com/feed/' },
