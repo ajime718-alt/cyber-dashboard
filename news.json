@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-24T11:33:39.623341+00:00",
+  "updated": "2026-12-24T12:36:13.630211+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+      "link": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/",
+      "pubDate": "2026-12-24T12:34:14+00:00",
+      "description": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Three Movable Type Vulnerabilities Exploited in Attacks",
+      "link": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/",
+      "pubDate": "2026-12-24T12:25:47+00:00",
+      "description": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+      "link": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
+      "pubDate": "2026-12-24T12:19:04+00:00",
+      "description": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
     {
       "title": "WhatsApp Business Accounts Hijacked Through Stolen Session Data Without OTP Verification",
       "link": "https://cyberpress.org/whatsapp-business-accounts-hijacked/",
@@ -487,13 +508,6 @@
       "source": "CyberScoop"
     },
     {
-      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
-      "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
-      "pubDate": "2026-12-22T16:33:51+00:00",
-      "description": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
       "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
       "pubDate": "2026-12-22T15:46:05+00:00",
@@ -508,25 +522,11 @@
       "source": "Infosecurity Magazine"
     },
     {
-      "title": "Game Over: Continue?",
-      "link": "https://www.securityweek.com/game-over-continue/",
-      "pubDate": "2026-12-22T14:30:00+00:00",
-      "description": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
       "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
       "link": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
       "pubDate": "2026-12-22T14:00:00+00:00",
       "description": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-      "link": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
-      "pubDate": "2026-12-22T13:47:29+00:00",
-      "description": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "Beijing is recruiting the engineers behind American AI",
