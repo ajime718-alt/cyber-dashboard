@@ -9,7 +9,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 
 FEEDS = [
-    ("Threatpost", "https://threatpost.com/feed/"),
+    ("CyberScoop", "https://cyberscoop.com/feed/"),
     ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
     ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
     ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
@@ -67,7 +67,7 @@ def fetch_feed(name, url):
                 link = link_el.get("href", "")
         date = parse_date(child_text(entry, ["pubDate", f"{ATOM}published", f"{ATOM}updated"]))
         desc = clean(child_text(entry, ["description", f"{ATOM}summary"]))[:300]
-        if title and link:
+        if title and link and date:
             items.append({
                 "title": title,
                 "link": link,
