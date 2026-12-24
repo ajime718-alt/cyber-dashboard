@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-24T18:06:51.648790+00:00",
-  "sources_ok": 9,
+  "updated": "2026-12-24T19:15:31.682471+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Exposed servers reveal how AI agents are going after the US government",
+      "link": "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers/",
+      "pubDate": "2026-12-24T18:55:23+00:00",
+      "description": "Researchers uncovered a detailed record of five hacking campaigns in which humans picked the targets and AI agents did much of the work, targeting 51 US government organizations and breaking into defense suppliers. The post Exposed servers reveal how AI agents are going after the US government appea",
+      "source": "CyberScoop"
+    },
     {
       "title": "Pentagon unveils new cyber strategy that highlights AI threats and opportunities",
       "link": "https://defensescoop.com/2026/12/24/defense-department-2026-cyber-strategy-hegseth/",
@@ -95,6 +102,13 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "WhatsApp Business Accounts Hijacked Through Stolen Session Data Without OTP Verification",
+      "link": "https://cyberpress.org/whatsapp-business-accounts-hijacked/",
+      "pubDate": "2026-12-24T11:21:51+00:00",
+      "description": "A financially motivated intrusion campaign is targeting small and midsize businesses across Asia-Pacific, particularly Southeast Asia, using trojanized business documents to establish remote access on Windows endpoints. The operators then exfiltrate WhatsApp session artifacts and browser credentials",
+      "source": "CyberPress"
+    },
+    {
       "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
       "link": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/",
       "pubDate": "2026-12-24T11:15:00+00:00",
@@ -116,11 +130,25 @@
       "source": "Infosecurity Magazine"
     },
     {
+      "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+      "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/",
+      "pubDate": "2026-12-24T09:55:13+00:00",
+      "description": "A threat operator has weaponized unrestricted file upload flaws across WordPress plugins to achieve unauthenticated remote code execution (RCE). Censys ARC researchers traced the campaign, observed from December 12 to December 23, 2026, to an OPNsense firewall on an Indonesian university network. Th",
+      "source": "CyberPress"
+    },
+    {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "pubDate": "2026-12-24T09:49:51+00:00",
       "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers Hijack Truck Drivers’ Phone Calls to Bypass Security Checks and Steal Cargo",
+      "link": "https://cyberpress.org/call-hijacking-enables-cargo-theft/",
+      "pubDate": "2026-12-24T09:48:42+00:00",
+      "description": "Hackers are targeting European freight companies with Android spyware that can divert truck drivers’ incoming calls, including the calls brokers use to verify carriers before releasing cargo. The spyware to a fake Windows fleet-tracking app and a phishing console that captures passwords and verifica",
+      "source": "CyberPress"
     },
     {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
@@ -144,6 +172,13 @@
       "source": "The Hacker News"
     },
     {
+      "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Defenses Against AI-Driven Cyber Threats",
+      "link": "https://cyberpress.org/palo-alto-networks-acquire-terra-security/",
+      "pubDate": "2026-12-24T09:23:18+00:00",
+      "description": "Palo Alto Networks announced on December 23, 2026, its intent to acquire Terra Security, an agentic offensive security company. The deal is designed to fuse autonomous adversary emulation with AI-driven defense, giving security operations teams empirical proof of which exposures are weaponizable in ",
+      "source": "CyberPress"
+    },
+    {
       "title": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
       "link": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
       "pubDate": "2026-12-24T09:00:00+00:00",
@@ -158,6 +193,41 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Hackers Can Steal Gmail and Outlook Sessions Using New Browser-in-the-Middle Phishing Kit",
+      "link": "https://cyberpress.org/phishing-kit-hijacks-webmail/",
+      "pubDate": "2026-12-24T07:39:25+00:00",
+      "description": "Cybersecurity researchers have documented a version of the BlueKit phishing platform that can hijack webmail sessions by tricking users into signing in through a browser controlled by attackers. The platform has offered phishing templates for Gmail and Outlook, among other services. Netcraft reporte",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Fake WhatsApp Invoices Let Hackers Hijack Business Accounts and Steal Browser Passwords",
+      "link": "https://cyberpress.org/fake-whatsapp-invoices-steal-credentials/",
+      "pubDate": "2026-12-24T07:29:49+00:00",
+      "description": "A WhatsApp account theft campaign targeting small and midsize businesses in Asia-Pacific, mainly in Southeast Asia. Attackers send fake invoices and other business documents that give them remote access to Windows computers. From there, they steal WhatsApp sessions and browser passwords, putting com",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Use AI Agents to Steal Millions of Bank Records, Passports and Customer Documents",
+      "link": "https://cyberpress.org/ai-agents-fuel-data-theft/",
+      "pubDate": "2026-12-24T07:20:35+00:00",
+      "description": "Bank statements, and other sensitive customer documents on a publicly accessible server operated by attackers using ARTEX, an AI-powered hacking framework. A task summary recovered from the server described an export of approximately 19.25 million records from six tables in a live database. Accordin",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Coruna iPhone Exploit Kit Found on Website Delivering ClickFix Windows Malware",
+      "link": "https://cyberpress.org/coruna-clickfix-share-site/",
+      "pubDate": "2026-12-24T07:13:18+00:00",
+      "description": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. Security researcher Anurag, reported finding both threats on the same site. The findings do not establish that the same group operated both thre",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Abuse GitHub Releases to Spread Windows Malware and Steal Developer Credentials",
+      "link": "https://cyberpress.org/hackers-weaponize-github-releases/",
+      "pubDate": "2026-12-24T07:06:24+00:00",
+      "description": "Attackers used GitHub Releases to spread a Windows malware loader and targeted developer credentials through GitHub Actions. Researchers uncovered the activity while investigating two malicious versions of pyxcp, a Python package used to measure and calibrate automotive and embedded systems, includi",
+      "source": "CyberPress"
+    },
+    {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
       "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
       "pubDate": "2026-12-24T06:32:03+00:00",
@@ -170,6 +240,13 @@
       "pubDate": "2026-12-24T06:29:15+00:00",
       "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
       "source": "SecurityWeek"
+    },
+    {
+      "title": "Fake Rust Chrome Extensions Steal Steam Sessions and Trick Players Into Giving Away Valuable Skins",
+      "link": "https://cyberpress.org/fake-extensions-target-rust/",
+      "pubDate": "2026-12-24T06:15:08+00:00",
+      "description": "Socket’s Threat Research Team identified six malicious Chrome extensions that stole Steam session cookies and tried to trick Rust players into trading away their valuable skins. Two appeared in the Chrome Web Store as “Rust+WebHelp,” while four used the name “Rust+ Helper.” The Chrome Web Store remo",
+      "source": "CyberPress"
     },
     {
       "title": "Cybercriminals find new ways to weaponize AI in Android malware",
@@ -520,13 +597,6 @@
       "pubDate": "2026-12-21T23:05:56+00:00",
       "description": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a Netherlands court today",
       "source": "Krebs on Security"
-    },
-    {
-      "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
-      "link": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
-      "pubDate": "2026-12-21T22:03:55+00:00",
-      "description": "Federal prosecutors charged the men with running BreachForums and extorting dozens of companies under the ShinyHunters moniker, demanding more than $30 million in ransoms. The post Unsealed indictment names 2 more members of ShinyHunters hacking group appeared first on CyberScoop .",
-      "source": "CyberScoop"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
