@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-24T14:37:32.003679+00:00",
+  "updated": "2026-12-24T15:35:02.956837+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
+      "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
+      "pubDate": "2026-12-24T15:00:00+00:00",
+      "description": "The move marks another significant shift by the Trump administration from the more restrained approach practiced by previous ones for fear of geopolitical blowback or online escalation between nation-states.",
+      "source": "The Record"
+    },
+    {
+      "title": "Trump’s AI task force tells agencies to address risks with existing laws",
+      "link": "https://fedscoop.com/trump-ai-force-agencies-risks-existing-law-memo/",
+      "pubDate": "2026-12-24T14:56:44+00:00",
+      "description": "The task force identified existing statutes for agencies to leverage in their enforcement actions related to AI systems across the government. The post Trump’s AI task force tells agencies to address risks with existing laws appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
     {
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
@@ -354,13 +368,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Suspected scam compound boss extradited to US from Japan",
-      "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
-      "pubDate": "2026-12-23T15:20:00+00:00",
-      "description": "Chinese national Su Yuanmiao appeared in a U.S. federal court on Tuesday — the first time a suspected leader of the scamming industry in Southeast Asia has been brought to the U.S. to face charges.",
-      "source": "The Record"
-    },
-    {
       "title": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
       "link": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "pubDate": "2026-12-23T15:00:10+00:00",
@@ -589,13 +596,6 @@
       "link": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
       "pubDate": "2026-12-21T20:35:50+00:00",
       "description": "The authorization goes through June, putting a more lasting overhaul in the hands of Democrats. The post Section 702 spying powers re-upped temporarily, with some changes and an uncertain future appeared first on CyberScoop .",
-      "source": "CyberScoop"
-    },
-    {
-      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
-      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
-      "pubDate": "2026-12-21T19:59:49+00:00",
-      "description": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it’s built on old mistakes appeared first on CyberScoop .",
       "source": "CyberScoop"
     },
     {
