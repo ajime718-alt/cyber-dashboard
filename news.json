@@ -1,8 +1,36 @@
 {
-  "updated": "2026-12-24T09:46:23.631275+00:00",
+  "updated": "2026-12-24T10:41:24.994626+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "HAECHI VII Operation Yields $142m in Seized Assets",
+      "link": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/",
+      "pubDate": "2026-12-24T10:30:00+00:00",
+      "description": "Over 5000 suspects identified in crackdown on cyber-enabled financial crime, known as HAECHI VII",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+      "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/",
+      "pubDate": "2026-12-24T09:55:13+00:00",
+      "description": "A threat operator has weaponized unrestricted file upload flaws across WordPress plugins to achieve unauthenticated remote code execution (RCE). Censys ARC researchers traced the campaign, observed from December 12 to December 23, 2026, to an OPNsense firewall on an Indonesian university network. Th",
+      "source": "CyberPress"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "pubDate": "2026-12-24T09:49:51+00:00",
+      "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers Hijack Truck Drivers’ Phone Calls to Bypass Security Checks and Steal Cargo",
+      "link": "https://cyberpress.org/call-hijacking-enables-cargo-theft/",
+      "pubDate": "2026-12-24T09:48:42+00:00",
+      "description": "Hackers are targeting European freight companies with Android spyware that can divert truck drivers’ incoming calls, including the calls brokers use to verify carriers before releasing cargo. The spyware to a fake Windows fleet-tracking app and a phishing console that captures passwords and verifica",
+      "source": "CyberPress"
+    },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
       "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -116,13 +144,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Sony Warns of PlayStation Account Takeovers as Hackers Exploit Social Engineering and Account Recovery",
-      "link": "https://cyberpress.org/sony-warns-of-playstation-account-takeovers/",
-      "pubDate": "2026-12-24T05:34:51+00:00",
-      "description": "Sony has issued a security advisory to PlayStation users as account takeover (ATO) reports intensify scrutiny of its identity recovery workflow. Released on December 22 through email and the PlayStation App, the notice recommends passkey enrollment, credential confidentiality and avoidance of websit",
-      "source": "CyberPress"
-    },
-    {
       "title": "Healthcare has the worst record on identity recovery testing",
       "link": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
       "pubDate": "2026-12-24T05:30:29+00:00",
@@ -135,13 +156,6 @@
       "pubDate": "2026-12-24T05:00:27+00:00",
       "description": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected o",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Casio Data Breach Exposes 1.35 Million Customer Records Following Yotpo Third-Party Cyberattack",
-      "link": "https://cyberpress.org/casio-data-breach-2/",
-      "pubDate": "2026-12-24T05:00:18+00:00",
-      "description": "Casio Computer Co., Ltd. has disclosed a supply chain compromise affecting 1,350,867 customer records after threat actors gained unauthorized access to servers operated by Yotpo. The US-based software-as-a-service (SaaS) provider supplies the “yotpo.” platform that Casio and its group companies use ",
-      "source": "CyberPress"
     },
     {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
@@ -424,13 +438,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "pubDate": "2026-12-22T22:32:06+00:00",
-      "description": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
       "pubDate": "2026-12-22T22:27:55+00:00",
@@ -583,13 +590,6 @@
       "pubDate": "2026-12-21T19:31:58+00:00",
       "description": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "Eurostar Warns Travelers of Scams After Supplier App Incident",
-      "link": "https://www.infosecurity-magazine.com/news/eurostar-supplier-app-incident/",
-      "pubDate": "2026-12-21T16:00:00+00:00",
-      "description": "Eurostar ruled out payment, passport and password data but did not name the supplier or app",
-      "source": "Infosecurity Magazine"
     },
     {
       "title": "How SelectQuote Turned Compliance Into Better Access Control",
