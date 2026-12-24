@@ -1,8 +1,50 @@
 {
-  "updated": "2026-12-24T05:39:22.696223+00:00",
-  "sources_ok": 9,
+  "updated": "2026-12-24T06:41:56.428566+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+      "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
+      "pubDate": "2026-12-24T06:29:15+00:00",
+      "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
+      "source": "SecurityWeek"
+    },
+    {
+      "title": "Fake Rust Chrome Extensions Steal Steam Sessions and Trick Players Into Giving Away Valuable Skins",
+      "link": "https://cyberpress.org/fake-extensions-target-rust/",
+      "pubDate": "2026-12-24T06:15:08+00:00",
+      "description": "Socket’s Threat Research Team identified six malicious Chrome extensions that stole Steam session cookies and tried to trick Rust players into trading away their valuable skins. Two appeared in the Chrome Web Store as “Rust+WebHelp,” while four used the name “Rust+ Helper.” The Chrome Web Store remo",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Cybercriminals find new ways to weaponize AI in Android malware",
+      "link": "https://www.helpnetsecurity.com/2026/12/24/zscaler-ai-powered-android-malware-report/",
+      "pubDate": "2026-12-24T06:00:09+00:00",
+      "description": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infr",
+      "source": "Help Net Security"
+    },
+    {
+      "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
+      "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
+      "pubDate": "2026-12-24T05:48:35+00:00",
+      "description": "The Linux kernel project published 548 distinct CVE announcements on December 22, 2026, roughly 71% more than the 320 posted during the preceding 14 days. The batch includes CVE-2026-146388, a use-after-free in the TUN virtual network driver that dates to Linux 3.6, released in September 2012. The d",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "pubDate": "2026-12-24T05:48:28+00:00",
+      "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "Sony Warns of PlayStation Account Takeovers as Hackers Exploit Social Engineering and Account Recovery",
+      "link": "https://cyberpress.org/sony-warns-of-playstation-account-takeovers/",
+      "pubDate": "2026-12-24T05:34:51+00:00",
+      "description": "Sony has issued a security advisory to PlayStation users as account takeover (ATO) reports intensify scrutiny of its identity recovery workflow. Released on December 22 through email and the PlayStation App, the notice recommends passkey enrollment, credential confidentiality and avoidance of websit",
+      "source": "CyberPress"
+    },
     {
       "title": "Healthcare has the worst record on identity recovery testing",
       "link": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
@@ -16,6 +58,20 @@
       "pubDate": "2026-12-24T05:00:27+00:00",
       "description": "A text about an unpaid toll, a message from a recruiter or a QR code can all give attackers a way into corporate systems, Zimperium warned in a list of 12 mobile scams organizations should prepare for in 2027. The company’s 2026 Global Mobile Threat Report puts the rise in phishing events detected o",
       "source": "Help Net Security"
+    },
+    {
+      "title": "Casio Data Breach Exposes 1.35 Million Customer Records Following Yotpo Third-Party Cyberattack",
+      "link": "https://cyberpress.org/casio-data-breach-2/",
+      "pubDate": "2026-12-24T05:00:18+00:00",
+      "description": "Casio Computer Co., Ltd. has disclosed a supply chain compromise affecting 1,350,867 customer records after threat actors gained unauthorized access to servers operated by Yotpo. The US-based software-as-a-service (SaaS) provider supplies the “yotpo.” platform that Casio and its group companies use ",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Can Exploit Critical Node.js JSON.parse Flaw to Execute Code on Servers",
+      "link": "https://cyberpress.org/critical-node-js-json-parse-flaw/",
+      "pubDate": "2026-12-24T04:56:09+00:00",
+      "description": "The Node.js Project has confirmed that a critical memory corruption defect in JSON.parse() can let unauthenticated remote attackers crash affected applications and, under conditions reproduced by the project’s security team, execute arbitrary code on a server. Tracked as CVE-2026-143945, the defect ",
+      "source": "CyberPress"
     },
     {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
@@ -165,11 +221,25 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "NemesIIS RCE Flaw Triggers 406,000 Exploitation Attempts Against Microsoft IIS Servers Worldwide",
+      "link": "https://cyberpress.org/nemesiis-rce-flaw/",
+      "pubDate": "2026-12-23T13:35:26+00:00",
+      "description": "Threat actors launched 406,697 exploitation attempts against CVE-2026-142748, dubbed NemesIIS, within 12 days, according to Shadowserver Foundation honeypot telemetry recorded through December 20, 2026. The critical remote code execution (RCE) flaw carries a CVSS score of 9.8 and targets ASP.NET on ",
+      "source": "CyberPress"
+    },
+    {
       "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
       "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
       "pubDate": "2026-12-23T12:56:04+00:00",
       "description": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve for",
       "source": "The Hacker News"
+    },
+    {
+      "title": "ServiceNow Patches Critical Sandbox Escape Flaw in AI Platform Enabling Unauthenticated Remote Code Execution",
+      "link": "https://cyberpress.org/servicenow-critical-sandbox-escape-flaw/",
+      "pubDate": "2026-12-23T12:35:59+00:00",
+      "description": "ServiceNow has remediated a critical script sandbox escape in the ServiceNow AI Platform that permits pre-authentication remote code execution (RCE). Tracked as CVE-2026-138442 (PRB2090664), the defect allows a remote actor holding no credentials to circumvent script isolation controls and execute a",
+      "source": "CyberPress"
     },
     {
       "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
@@ -200,11 +270,18 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "pubDate": "2026-12-23T11:41:17+00:00",
-      "description": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news ",
-      "source": "The Hacker News"
+      "title": "Hackers Steal €220 Million From French Bank Crédit Mutuel Arkéa Through Third-Party IT Provider",
+      "link": "https://cyberpress.org/e220-million-from-french-bank-credit/",
+      "pubDate": "2026-12-23T11:36:33+00:00",
+      "description": "French prosecutors have put the preliminary cost of a cyber heist at Crédit Mutuel Arkéa at €220 million ($235 million), more than double the roughly €100 million the bank reported missing in November. The Paris public prosecutor’s office confirmed to Reuters on December 20 that it had supplied the ",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Meta’s WhatsApp Muse AI Agent Risks Exposing Sensitive Emails Through Connected Mailboxes",
+      "link": "https://cyberpress.org/metas-whatsapp-muse-ai-agent-risks/",
+      "pubDate": "2026-12-23T11:14:29+00:00",
+      "description": "Meta’s Muse AI agent can process sensitive correspondence from people who never opted into the service when a user connects an email account, Dutch consumer organization Consumentenbond warned on December 22, 2026. The group advised against using Muse after testing the assistant, which became availa",
+      "source": "CyberPress"
     },
     {
       "title": "Financial services giant Voya discloses data breach affecting advisors",
@@ -212,6 +289,13 @@
       "pubDate": "2026-12-23T10:40:05+00:00",
       "description": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Fujifilm Cloud Breach Exposes Authentication Tokens and Client Secrets, Disrupts Business Services",
+      "link": "https://cyberpress.org/fujifilm-cloud-breach/",
+      "pubDate": "2026-12-23T10:24:31+00:00",
+      "description": "FUJIFILM Business Innovation has disclosed an intrusion targeting the authentication infrastructure behind its cloud services, potentially compromising thousands of machine credentials. The company suspended or restricted affected platforms from approximately 1:00 a.m. JST on December 18 to contain ",
+      "source": "CyberPress"
     },
     {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
@@ -312,13 +396,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Blame for AI agent misbehavior falls on vendors and staff almost equally",
-      "link": "https://www.helpnetsecurity.com/2026/12/23/gravitee-report-ai-agent-security-incidents-accountability/",
-      "pubDate": "2026-12-23T05:30:12+00:00",
-      "description": "More than half of organizations running AI agents dealt with a confirmed or suspected security or privacy incident involving one of them in the past year, and only about a quarter of those went on to hold a named person formally responsible, according to a Gravitee survey. The company polled 900 tec",
-      "source": "Help Net Security"
-    },
-    {
       "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
       "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
       "pubDate": "2026-12-22T22:32:06+00:00",
@@ -386,13 +463,6 @@
       "link": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
       "pubDate": "2026-12-22T13:33:46+00:00",
       "description": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
-    },
-    {
-      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
-      "link": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
-      "pubDate": "2026-12-22T12:26:58+00:00",
-      "description": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
       "source": "SecurityWeek"
     },
     {
