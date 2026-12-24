@@ -1,8 +1,43 @@
 {
-  "updated": "2026-12-24T13:46:38.500771+00:00",
+  "updated": "2026-12-24T14:37:32.003679+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+      "link": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
+      "pubDate": "2026-12-24T14:30:00+00:00",
+      "description": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+      "source": "Dark Reading"
+    },
+    {
+      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "pubDate": "2026-12-24T14:09:37+00:00",
+      "description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead ",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "pubDate": "2026-12-24T14:06:20+00:00",
+      "description": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
+      "source": "The Hacker News"
+    },
+    {
+      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "pubDate": "2026-12-24T14:00:43+00:00",
+      "description": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+      "source": "BleepingComputer"
+    },
+    {
+      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+      "link": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
+      "pubDate": "2026-12-24T14:00:33+00:00",
+      "description": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+      "source": "Dark Reading"
+    },
     {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
@@ -207,6 +242,13 @@
       "source": "Help Net Security"
     },
     {
+      "title": "F5 Bets Agent Intent will Become a Critical Security Control",
+      "link": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
+      "pubDate": "2026-12-23T22:51:14+00:00",
+      "description": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+      "source": "Dark Reading"
+    },
+    {
       "title": "MoneyGram agrees to $5 million settlement after 2024 cyberattack",
       "link": "https://therecord.media/moneygram-new-york-state-5-million-settlement",
       "pubDate": "2026-12-23T21:25:00+00:00",
@@ -312,13 +354,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "pubDate": "2026-12-23T15:29:06+00:00",
-      "description": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker re",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Suspected scam compound boss extradited to US from Japan",
       "link": "https://therecord.media/alleged-scam-compound-boss-su-yuanmiao-extradited-to-us",
       "pubDate": "2026-12-23T15:20:00+00:00",
@@ -361,25 +396,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "pubDate": "2026-12-23T12:56:04+00:00",
-      "description": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve for",
-      "source": "The Hacker News"
-    },
-    {
       "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
       "link": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
       "pubDate": "2026-12-23T11:49:58+00:00",
       "description": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Financial services giant Voya discloses data breach affecting advisors",
-      "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
-      "pubDate": "2026-12-23T10:40:05+00:00",
-      "description": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
@@ -564,13 +585,6 @@
       "source": "CyberScoop"
     },
     {
-      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
-      "pubDate": "2026-12-21T21:48:37+00:00",
-      "description": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-      "source": "Dark Reading"
-    },
-    {
       "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
       "link": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
       "pubDate": "2026-12-21T20:35:50+00:00",
@@ -583,20 +597,6 @@
       "pubDate": "2026-12-21T19:59:49+00:00",
       "description": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it’s built on old mistakes appeared first on CyberScoop .",
       "source": "CyberScoop"
-    },
-    {
-      "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
-      "link": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
-      "pubDate": "2026-12-21T19:31:58+00:00",
-      "description": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
-      "source": "Dark Reading"
-    },
-    {
-      "title": "How SelectQuote Turned Compliance Into Better Access Control",
-      "link": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
-      "pubDate": "2026-12-21T15:27:39+00:00",
-      "description": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
-      "source": "Dark Reading"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
