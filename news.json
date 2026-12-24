@@ -1,8 +1,50 @@
 {
-  "updated": "2026-12-24T06:41:56.428566+00:00",
+  "updated": "2026-12-24T07:54:47.988950+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Hackers Can Steal Gmail and Outlook Sessions Using New Browser-in-the-Middle Phishing Kit",
+      "link": "https://cyberpress.org/phishing-kit-hijacks-webmail/",
+      "pubDate": "2026-12-24T07:39:25+00:00",
+      "description": "Cybersecurity researchers have documented a version of the BlueKit phishing platform that can hijack webmail sessions by tricking users into signing in through a browser controlled by attackers. The platform has offered phishing templates for Gmail and Outlook, among other services. Netcraft reporte",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Fake WhatsApp Invoices Let Hackers Hijack Business Accounts and Steal Browser Passwords",
+      "link": "https://cyberpress.org/fake-whatsapp-invoices-steal-credentials/",
+      "pubDate": "2026-12-24T07:29:49+00:00",
+      "description": "A WhatsApp account theft campaign targeting small and midsize businesses in Asia-Pacific, mainly in Southeast Asia. Attackers send fake invoices and other business documents that give them remote access to Windows computers. From there, they steal WhatsApp sessions and browser passwords, putting com",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Use AI Agents to Steal Millions of Bank Records, Passports and Customer Documents",
+      "link": "https://cyberpress.org/ai-agents-fuel-data-theft/",
+      "pubDate": "2026-12-24T07:20:35+00:00",
+      "description": "Bank statements, and other sensitive customer documents on a publicly accessible server operated by attackers using ARTEX, an AI-powered hacking framework. A task summary recovered from the server described an export of approximately 19.25 million records from six tables in a live database. Accordin",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Coruna iPhone Exploit Kit Found on Website Delivering ClickFix Windows Malware",
+      "link": "https://cyberpress.org/coruna-clickfix-share-site/",
+      "pubDate": "2026-12-24T07:13:18+00:00",
+      "description": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. Security researcher Anurag, reported finding both threats on the same site. The findings do not establish that the same group operated both thre",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Hackers Abuse GitHub Releases to Spread Windows Malware and Steal Developer Credentials",
+      "link": "https://cyberpress.org/hackers-weaponize-github-releases/",
+      "pubDate": "2026-12-24T07:06:24+00:00",
+      "description": "Attackers used GitHub Releases to spread a Windows malware loader and targeted developer credentials through GitHub Actions. Researchers uncovered the activity while investigating two malicious versions of pyxcp, a Python package used to measure and calibrate automotive and embedded systems, includi",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "pubDate": "2026-12-24T06:32:03+00:00",
+      "description": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, ch",
+      "source": "The Hacker News"
+    },
     {
       "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
       "link": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
@@ -221,25 +263,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "NemesIIS RCE Flaw Triggers 406,000 Exploitation Attempts Against Microsoft IIS Servers Worldwide",
-      "link": "https://cyberpress.org/nemesiis-rce-flaw/",
-      "pubDate": "2026-12-23T13:35:26+00:00",
-      "description": "Threat actors launched 406,697 exploitation attempts against CVE-2026-142748, dubbed NemesIIS, within 12 days, according to Shadowserver Foundation honeypot telemetry recorded through December 20, 2026. The critical remote code execution (RCE) flaw carries a CVSS score of 9.8 and targets ASP.NET on ",
-      "source": "CyberPress"
-    },
-    {
       "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
       "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
       "pubDate": "2026-12-23T12:56:04+00:00",
       "description": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve for",
       "source": "The Hacker News"
-    },
-    {
-      "title": "ServiceNow Patches Critical Sandbox Escape Flaw in AI Platform Enabling Unauthenticated Remote Code Execution",
-      "link": "https://cyberpress.org/servicenow-critical-sandbox-escape-flaw/",
-      "pubDate": "2026-12-23T12:35:59+00:00",
-      "description": "ServiceNow has remediated a critical script sandbox escape in the ServiceNow AI Platform that permits pre-authentication remote code execution (RCE). Tracked as CVE-2026-138442 (PRB2090664), the defect allows a remote actor holding no credentials to circumvent script isolation controls and execute a",
-      "source": "CyberPress"
     },
     {
       "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
@@ -263,39 +291,11 @@
       "source": "SecurityWeek"
     },
     {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "pubDate": "2026-12-23T11:43:04+00:00",
-      "description": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Hackers Steal €220 Million From French Bank Crédit Mutuel Arkéa Through Third-Party IT Provider",
-      "link": "https://cyberpress.org/e220-million-from-french-bank-credit/",
-      "pubDate": "2026-12-23T11:36:33+00:00",
-      "description": "French prosecutors have put the preliminary cost of a cyber heist at Crédit Mutuel Arkéa at €220 million ($235 million), more than double the roughly €100 million the bank reported missing in November. The Paris public prosecutor’s office confirmed to Reuters on December 20 that it had supplied the ",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Meta’s WhatsApp Muse AI Agent Risks Exposing Sensitive Emails Through Connected Mailboxes",
-      "link": "https://cyberpress.org/metas-whatsapp-muse-ai-agent-risks/",
-      "pubDate": "2026-12-23T11:14:29+00:00",
-      "description": "Meta’s Muse AI agent can process sensitive correspondence from people who never opted into the service when a user connects an email account, Dutch consumer organization Consumentenbond warned on December 22, 2026. The group advised against using Muse after testing the assistant, which became availa",
-      "source": "CyberPress"
-    },
-    {
       "title": "Financial services giant Voya discloses data breach affecting advisors",
       "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
       "pubDate": "2026-12-23T10:40:05+00:00",
       "description": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
       "source": "BleepingComputer"
-    },
-    {
-      "title": "Fujifilm Cloud Breach Exposes Authentication Tokens and Client Secrets, Disrupts Business Services",
-      "link": "https://cyberpress.org/fujifilm-cloud-breach/",
-      "pubDate": "2026-12-23T10:24:31+00:00",
-      "description": "FUJIFILM Business Innovation has disclosed an intrusion targeting the authentication infrastructure behind its cloud services, potentially compromising thousands of machine credentials. The company suspended or restricted affected platforms from approximately 1:00 a.m. JST on December 18 to contain ",
-      "source": "CyberPress"
     },
     {
       "title": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
