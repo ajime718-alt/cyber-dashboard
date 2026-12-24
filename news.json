@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-24T15:35:02.956837+00:00",
+  "updated": "2026-12-24T16:33:45.361608+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "pubDate": "2026-12-24T16:02:30+00:00",
+      "description": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being develop",
+      "source": "The Hacker News"
+    },
     {
       "title": "Pentagon turns to private sector to bolster offensive cyber capabilities",
       "link": "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -305,6 +312,13 @@
       "source": "The Hacker News"
     },
     {
+      "title": "Healthcare Sector Gets New AI-Focused Playbooks",
+      "link": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
+      "pubDate": "2026-12-23T18:49:38+00:00",
+      "description": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+      "source": "Dark Reading"
+    },
+    {
       "title": "W3C resets all account passwords after hackers breach its systems",
       "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
       "pubDate": "2026-12-23T18:33:14+00:00",
@@ -358,13 +372,6 @@
       "link": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
       "pubDate": "2026-12-23T16:09:00+00:00",
       "description": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations th",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "pubDate": "2026-12-23T15:43:25+00:00",
-      "description": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, whic",
       "source": "The Hacker News"
     },
     {
@@ -569,13 +576,6 @@
       "pubDate": "2026-12-22T10:05:00+00:00",
       "description": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
       "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-      "link": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
-      "pubDate": "2026-12-21T23:18:38+00:00",
-      "description": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-      "source": "Dark Reading"
     },
     {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
