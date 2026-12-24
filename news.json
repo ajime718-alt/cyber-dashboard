@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-24T10:41:24.994626+00:00",
+  "updated": "2026-12-24T11:33:39.623341+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "WhatsApp Business Accounts Hijacked Through Stolen Session Data Without OTP Verification",
+      "link": "https://cyberpress.org/whatsapp-business-accounts-hijacked/",
+      "pubDate": "2026-12-24T11:21:51+00:00",
+      "description": "A financially motivated intrusion campaign is targeting small and midsize businesses across Asia-Pacific, particularly Southeast Asia, using trojanized business documents to establish remote access on Windows endpoints. The operators then exfiltrate WhatsApp session artifacts and browser credentials",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
+      "link": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/",
+      "pubDate": "2026-12-24T11:15:00+00:00",
+      "description": "Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com",
+      "source": "Infosecurity Magazine"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "pubDate": "2026-12-24T10:50:25+00:00",
+      "description": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "HAECHI VII Operation Yields $142m in Seized Assets",
       "link": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/",
@@ -128,13 +149,6 @@
       "pubDate": "2026-12-24T06:00:09+00:00",
       "description": "Cybercriminals are integrating AI into Android malware, extending its use beyond code generation to malware distribution and control of infected devices, according to Zscaler’s ThreatLabz 2026 Mobile Report. Nearly 22 million Android malware transactions were blocked through the company’s cloud infr",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Linux Kernel Discloses 548 CVEs in One Day, Including 14-Year-Old Memory Leak Vulnerability",
-      "link": "https://cyberpress.org/linux-kernel-discloses-548-cves/",
-      "pubDate": "2026-12-24T05:48:35+00:00",
-      "description": "The Linux kernel project published 548 distinct CVE announcements on December 22, 2026, roughly 71% more than the 320 posted during the preceding 14 days. The batch includes CVE-2026-146388, a use-after-free in the TUN virtual network driver that dates to Linux 3.6, released in September 2012. The d",
-      "source": "CyberPress"
     },
     {
       "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
@@ -396,13 +410,6 @@
       "source": "Help Net Security"
     },
     {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "pubDate": "2026-12-23T08:30:49+00:00",
-      "description": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-      "source": "BleepingComputer"
-    },
-    {
       "title": "Defending against agentic attacks without replacing your security stack",
       "link": "https://www.helpnetsecurity.com/2026/12/23/sola-security-defending-against-agentic-cyberattacks/",
       "pubDate": "2026-12-23T08:08:56+00:00",
@@ -533,13 +540,6 @@
       "link": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
       "pubDate": "2026-12-22T10:05:00+00:00",
       "description": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
-      "source": "Infosecurity Magazine"
-    },
-    {
-      "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
-      "link": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
-      "pubDate": "2026-12-22T09:15:00+00:00",
-      "description": "The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers",
       "source": "Infosecurity Magazine"
     },
     {
