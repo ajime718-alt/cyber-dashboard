@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T09:39:17.047731+00:00",
+  "updated": "2026-12-24T09:46:23.631275+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
@@ -200,6 +200,13 @@
       "source": "BleepingComputer"
     },
     {
+      "title": "House leaders press financial industry on quantum-era encryption",
+      "link": "https://cyberscoop.com/house-leaders-press-financial-industry-on-quantum-era-encryption/",
+      "pubDate": "2026-12-23T18:15:10+00:00",
+      "description": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption. The post House leaders press financial industry on quantum-era encryption appeared first o",
+      "source": "CyberScoop"
+    },
+    {
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "pubDate": "2026-12-23T17:40:49+00:00",
@@ -212,6 +219,13 @@
       "pubDate": "2026-12-23T17:05:31+00:00",
       "description": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
       "source": "Dark Reading"
+    },
+    {
+      "title": "Palo Alto Networks to buy offensive AI security startup Terra Security",
+      "link": "https://cyberscoop.com/palo-alto-networks-to-acquire-terra-security-agentic-offensive-ai/",
+      "pubDate": "2026-12-23T16:55:31+00:00",
+      "description": "The deal would add software that attacks like a real adversary, testing for flaws faster than human teams can fix them. The post Palo Alto Networks to buy offensive AI security startup Terra Security appeared first on CyberScoop .",
+      "source": "CyberScoop"
     },
     {
       "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
@@ -431,6 +445,13 @@
       "source": "Dark Reading"
     },
     {
+      "title": "AI agents are accelerating cyberattacks against states. Can they keep up?",
+      "link": "https://statescoop.com/ai-agents-are-accelerating-cyberattacks-against-states-can-they-keep-up/",
+      "pubDate": "2026-12-22T19:43:22+00:00",
+      "description": "The post AI agents are accelerating cyberattacks against states. Can they keep up? appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
+    {
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
       "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
       "pubDate": "2026-12-22T19:22:06+00:00",
@@ -438,11 +459,32 @@
       "source": "Dark Reading"
     },
     {
+      "title": "USPS confirms cyberattack after extortion group claims theft of customer, employee data",
+      "link": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/",
+      "pubDate": "2026-12-22T17:49:30+00:00",
+      "description": "The U.S. Postal Service says it contained an intrusion and kept holiday operations running after a new extortion group known as The Cabal claimed to have stolen internal databases and user records. The post USPS confirms cyberattack after extortion group claims theft of customer, employee data appea",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+      "link": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/",
+      "pubDate": "2026-12-22T17:06:17+00:00",
+      "description": "The MobileBackup zero-day may have been used in targeted attacks that leveraged spyware. The post Apple patches iPhone flaws, including one suspected in targeted attacks appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
+    {
       "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
       "link": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
       "pubDate": "2026-12-22T16:33:51+00:00",
       "description": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek .",
       "source": "SecurityWeek"
+    },
+    {
+      "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+      "link": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/",
+      "pubDate": "2026-12-22T15:46:05+00:00",
+      "description": "The intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service. The post Ivanti takes ITSM cloud offline after automated attack using AI tools appeared first on CyberScoop .",
+      "source": "CyberScoop"
     },
     {
       "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
@@ -473,6 +515,13 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Beijing is recruiting the engineers behind American AI",
+      "link": "https://cyberscoop.com/china-recruiting-american-ai-engineers-miracleplus-sanctions-opinion-op-ed/",
+      "pubDate": "2026-12-22T11:00:00+00:00",
+      "description": "Sanctions against MiraclePlus reveal how Beijing operates a systemic talent-recruitment pipeline targeting American AI engineers, forcing U.S. companies to look beyond individual employees and scrutinize the backers behind them. The post Beijing is recruiting the engineers behind American AI appeare",
+      "source": "CyberScoop"
+    },
+    {
       "title": "Windows Updates Left Unpatched Weeks After Release",
       "link": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/",
       "pubDate": "2026-12-22T10:05:00+00:00",
@@ -501,11 +550,32 @@
       "source": "Krebs on Security"
     },
     {
+      "title": "Unsealed indictment names 2 more members of ShinyHunters hacking group",
+      "link": "https://cyberscoop.com/unsealed-indictment-shinyhunters-breachforums-french-men-charged/",
+      "pubDate": "2026-12-21T22:03:55+00:00",
+      "description": "Federal prosecutors charged the men with running BreachForums and extorting dozens of companies under the ShinyHunters moniker, demanding more than $30 million in ransoms. The post Unsealed indictment names 2 more members of ShinyHunters hacking group appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
+    {
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
       "pubDate": "2026-12-21T21:48:37+00:00",
       "description": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
       "source": "Dark Reading"
+    },
+    {
+      "title": "Section 702 spying powers re-upped temporarily, with some changes and an uncertain future",
+      "link": "https://cyberscoop.com/fisa-section-702-temporary-six-month-reauthorization-june-2027/",
+      "pubDate": "2026-12-21T20:35:50+00:00",
+      "description": "The authorization goes through June, putting a more lasting overhaul in the hands of Democrats. The post Section 702 spying powers re-upped temporarily, with some changes and an uncertain future appeared first on CyberScoop .",
+      "source": "CyberScoop"
+    },
+    {
+      "title": "The AI-powered attack wave is real, but it’s built on old mistakes",
+      "link": "https://cyberscoop.com/ai-powered-cyberattacks-artex-cyberstrike-ai-xalgorix-security-hygiene/",
+      "pubDate": "2026-12-21T19:59:49+00:00",
+      "description": "Open-source AI hacking frameworks are speeding up attacks on outdated, insecure systems. Yet, defenders who keep up with basic security hygiene can blunt much of the damage. The post The AI-powered attack wave is real, but it’s built on old mistakes appeared first on CyberScoop .",
+      "source": "CyberScoop"
     },
     {
       "title": "Pig Butchering Scam Adds Mobile Malware to Steal Crypto, Keychains",
@@ -590,83 +660,6 @@
       "pubDate": "2026-11-05T04:36:17+00:00",
       "description": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web hosting business was g",
       "source": "Krebs on Security"
-    },
-    {
-      "title": "Student Loan Breach Exposes 2.5M Records",
-      "link": "https://threatpost.com/student-loan-breach-exposes-2-5m-records/180492/",
-      "pubDate": "2022-08-31T12:57:48+00:00",
-      "description": "2.5 million people were affected, in a breach that could spell more trouble down the line.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Watering Hole Attacks Push ScanBox Keylogger",
-      "link": "https://threatpost.com/watering-hole-attacks-push-scanbox-keylogger/180490/",
-      "pubDate": "2022-08-30T16:00:43+00:00",
-      "description": "Researchers uncover a watering hole attack likely carried out by APT TA423, which attempts to plant the ScanBox JavaScript-based reconnaissance tool.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Tentacles of ‘0ktapus’ Threat Group Victimize 130 Firms",
-      "link": "https://threatpost.com/0ktapus-victimize-130-firms/180487/",
-      "pubDate": "2022-08-29T14:56:19+00:00",
-      "description": "Over 130 companies tangled in sprawling phishing campaign that spoofed a multi-factor authentication system.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Ransomware Attacks are on the Rise",
-      "link": "https://threatpost.com/ransomware-attacks-are-on-the-rise/180481/",
-      "pubDate": "2022-08-26T16:44:27+00:00",
-      "description": "Lockbit is by far this summer’s most prolific ransomware group, trailed by two offshoots of the Conti group.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Cybercriminals Are Selling Access to Chinese Surveillance Cameras",
-      "link": "https://threatpost.com/cybercriminals-are-selling-access-to-chinese-surveillance-cameras/180478/",
-      "pubDate": "2022-08-25T18:47:15+00:00",
-      "description": "Tens of thousands of cameras have failed to patch a critical, 11-month-old CVE, leaving thousands of organizations exposed.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Twitter Whistleblower Complaint: The TL;DR Version",
-      "link": "https://threatpost.com/twitter-whistleblower-tldr-version/180472/",
-      "pubDate": "2022-08-24T14:17:04+00:00",
-      "description": "Twitter is blasted for security and privacy lapses by the company’s former head of security who alleges the social media giant’s actions amount to a national security risk.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Firewall Bug Under Active Attack Triggers CISA Warning",
-      "link": "https://threatpost.com/firewall-bug-under-active-attack-cisa-warning/180467/",
-      "pubDate": "2022-08-23T13:19:58+00:00",
-      "description": "CISA is warning that Palo Alto Networks’ PAN-OS is under active attack and needs to be patched ASAP.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Fake Reservation Links Prey on Weary Travelers",
-      "link": "https://threatpost.com/reservation-links-prey-on-travelers/180462/",
-      "pubDate": "2022-08-22T13:59:06+00:00",
-      "description": "Fake travel reservations are exacting more pain from the travel weary, already dealing with the misery of canceled flights and overbooked hotels.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "iPhone Users Urged to Update to Patch 2 Zero-Days",
-      "link": "https://threatpost.com/iphone-users-urged-to-update-to-patch-2-zero-days-under-attack/180448/",
-      "pubDate": "2022-08-19T15:25:56+00:00",
-      "description": "Separate fixes to macOS and iOS patch respective flaws in the kernel and WebKit that can allow threat actors to take over devices and are under attack.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "Google Patches Chrome’s Fifth Zero-Day of the Year",
-      "link": "https://threatpost.com/google-patches-chromes-fifth-zero-day-of-the-year/180432/",
-      "pubDate": "2022-08-18T14:31:38+00:00",
-      "description": "An insufficient validation input flaw, one of 11 patched in an update this week, could allow for arbitrary code execution and is under active attack.",
-      "source": "Threatpost"
-    },
-    {
-      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
-      "pubDate": "",
-      "description": "",
-      "source": "Dark Reading"
     }
   ]
 }
