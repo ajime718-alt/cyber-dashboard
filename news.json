@@ -1,8 +1,22 @@
 {
-  "updated": "2026-12-25T12:03:17.169366+00:00",
+  "updated": "2026-12-25T13:22:09.327907+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident",
+      "link": "https://cyberpress.org/bank-of-india-suspends-digital-banking-services/",
+      "pubDate": "2026-12-25T13:00:05+00:00",
+      "description": "Bank of India temporarily suspended several digital banking services on December 24 after detecting a suspected cybersecurity incident in its online banking transaction flow. The state-owned lender said login credentials belonging to a few customers may have been compromised. It halted fund transfer",
+      "source": "CyberPress"
+    },
+    {
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "pubDate": "2026-12-25T12:33:46+00:00",
+      "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
+      "source": "SecurityWeek"
+    },
     {
       "title": "Lazarus Hackers Deploy New BLINDINGCAN Backdoor in Windows Attacks",
       "link": "https://cyberpress.org/lazarus-hackers-deploy-new-blindingcan-backdoor/",
@@ -256,13 +270,6 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Palo Alto Networks to Acquire Terra Security to Strengthen Defenses Against AI-Driven Cyber Threats",
-      "link": "https://cyberpress.org/palo-alto-networks-acquire-terra-security/",
-      "pubDate": "2026-12-24T09:23:18+00:00",
-      "description": "Palo Alto Networks announced on December 23, 2026, its intent to acquire Terra Security, an agentic offensive security company. The deal is designed to fuse autonomous adversary emulation with AI-driven defense, giving security operations teams empirical proof of which exposures are weaponizable in ",
-      "source": "CyberPress"
-    },
-    {
       "title": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
       "link": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
       "pubDate": "2026-12-24T09:00:00+00:00",
@@ -492,13 +499,6 @@
       "pubDate": "2026-12-23T07:00:10+00:00",
       "description": "In this interview with Help Net Security, Chris Newton-Smith, CEO of IO, explains how security teams can deal with unapproved AI tools at work. He says companies should start with their own records when tracing what data an AI connection touched, since vendors often share little. Newton-Smith sets o",
       "source": "Help Net Security"
-    },
-    {
-      "title": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-      "link": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/",
-      "pubDate": "2026-12-23T06:47:22+00:00",
-      "description": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on SecurityWeek .",
-      "source": "SecurityWeek"
     },
     {
       "title": "GHOSTS: Free user simulation framework for cyber training and exercise",
