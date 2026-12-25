@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-25T06:44:37.645227+00:00",
+  "updated": "2026-12-25T07:56:06.971230+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "pubDate": "2026-12-25T06:53:34+00:00",
+      "description": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The ad",
+      "source": "The Hacker News"
+    },
     {
       "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
       "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
@@ -338,13 +345,6 @@
       "pubDate": "2026-12-23T20:00:00+00:00",
       "description": "The government of Omaha, Nebraska, confirmed it is being extorted by hackers who stole data related to the city’s nearly 500,000 residents amid a raft of incidents affecting local governments across the U.S.",
       "source": "The Record"
-    },
-    {
-      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
-      "pubDate": "2026-12-23T19:36:16+00:00",
-      "description": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports a",
-      "source": "The Hacker News"
     },
     {
       "title": "Healthcare Gets New AI-Focused Playbooks",
