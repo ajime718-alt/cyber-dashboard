@@ -1,8 +1,29 @@
 {
-  "updated": "2026-12-25T09:36:01.108876+00:00",
+  "updated": "2026-12-25T10:33:32.804250+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "PartyLine Hackers Target 300+ Payment Pages in Global Card-Skimming Campaign",
+      "link": "https://cyberpress.org/partyline-hackers-target-300-payment-pages/",
+      "pubDate": "2026-12-25T10:23:08+00:00",
+      "description": "A card-skimming operation dubbed PartyLine planted malicious JavaScript on more than 300 payment pages across eight countries, according to a Guardio Labs investigation published December 24, 2026. The campaign reached portals that collect parking fines, utility bills, property taxes and social secu",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Apple AirDrop Vulnerability Forces iPhones to Open Malicious PDF Files Automatically",
+      "link": "https://cyberpress.org/apple-airdrop-vulnerability/",
+      "pubDate": "2026-12-25T10:10:01+00:00",
+      "description": "Security researchers showed that an iPhone running iOS 27.3 could automatically accept and open a malicious PDF sent via AirDrop, even when receiving was set to Contacts Only. In the December 24 demonstration, the phone treated a nearby laptop as another device belonging to its owner. No one had to ",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Rsyslog OpenSSL Vulnerability Exposes Logging Servers to Log Manipulation",
+      "link": "https://cyberpress.org/rsyslog-openssl-vulnerability/",
+      "pubDate": "2026-12-25T10:00:10+00:00",
+      "description": "Rsyslog maintainers patched a vulnerability in the software’s OpenSSL network stream driver that could let unauthorized peers submit forged records to centralized logging servers. The flaw, tracked as GHSA-cgw2-vc9c-p4g9, affects versions through 8.2612.21 and was fixed in daily stable release 8.261",
+      "source": "CyberPress"
+    },
     {
       "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
       "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -242,20 +263,6 @@
       "source": "CyberPress"
     },
     {
-      "title": "Coruna iPhone Exploit Kit Found on Website Delivering ClickFix Windows Malware",
-      "link": "https://cyberpress.org/coruna-clickfix-share-site/",
-      "pubDate": "2026-12-24T07:13:18+00:00",
-      "description": "A compromised website hosted traces of the Coruna iPhone exploit kit alongside a fake Cloudflare verification page that delivered malware to Windows users. Security researcher Anurag, reported finding both threats on the same site. The findings do not establish that the same group operated both thre",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Hackers Abuse GitHub Releases to Spread Windows Malware and Steal Developer Credentials",
-      "link": "https://cyberpress.org/hackers-weaponize-github-releases/",
-      "pubDate": "2026-12-24T07:06:24+00:00",
-      "description": "Attackers used GitHub Releases to spread a Windows malware loader and targeted developer credentials through GitHub Actions. Researchers uncovered the activity while investigating two malicious versions of pyxcp, a Python package used to measure and calibrate automotive and embedded systems, includi",
-      "source": "CyberPress"
-    },
-    {
       "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
       "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
       "pubDate": "2026-12-24T06:32:03+00:00",
@@ -268,13 +275,6 @@
       "pubDate": "2026-12-24T06:29:15+00:00",
       "description": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek .",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Fake Rust Chrome Extensions Steal Steam Sessions and Trick Players Into Giving Away Valuable Skins",
-      "link": "https://cyberpress.org/fake-extensions-target-rust/",
-      "pubDate": "2026-12-24T06:15:08+00:00",
-      "description": "Socket’s Threat Research Team identified six malicious Chrome extensions that stole Steam session cookies and tried to trick Rust players into trading away their valuable skins. Two appeared in the Chrome Web Store as “Rust+WebHelp,” while four used the name “Rust+ Helper.” The Chrome Web Store remo",
-      "source": "CyberPress"
     },
     {
       "title": "Cybercriminals find new ways to weaponize AI in Android malware",
