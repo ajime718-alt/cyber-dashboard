@@ -1,14 +1,28 @@
 {
-  "updated": "2026-12-25T16:02:00.427840+00:00",
-  "sources_ok": 9,
+  "updated": "2026-12-25T17:03:26.815278+00:00",
+  "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "pubDate": "2026-12-25T15:53:47+00:00",
+      "description": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisor",
+      "source": "The Hacker News"
+    },
     {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "pubDate": "2026-12-25T15:21:32+00:00",
       "description": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident",
+      "link": "https://cyberpress.org/bank-of-india-suspends-digital-banking-services/",
+      "pubDate": "2026-12-25T13:00:05+00:00",
+      "description": "Bank of India temporarily suspended several digital banking services on December 24 after detecting a suspected cybersecurity incident in its online banking transaction flow. The state-owned lender said login credentials belonging to a few customers may have been compromised. It halted fund transfer",
+      "source": "CyberPress"
     },
     {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
@@ -18,11 +32,53 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "Lazarus Hackers Deploy New BLINDINGCAN Backdoor in Windows Attacks",
+      "link": "https://cyberpress.org/lazarus-hackers-deploy-new-blindingcan-backdoor/",
+      "pubDate": "2026-12-25T11:20:22+00:00",
+      "description": "Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using a persistent Windows service to run the malware in memory. Gen Threat Labs traced the intrusion from the service that loaded the backdoor to the tools it deployed to record keystrokes, cap",
+      "source": "CyberPress"
+    },
+    {
+      "title": "KFC Japan Data Breach May Expose 17.45 Million Customers’ Personal Data and Prepaid Card PINs",
+      "link": "https://cyberpress.org/kfc-japan-data-breach/",
+      "pubDate": "2026-12-25T10:43:32+00:00",
+      "description": "KFC Japan says personal information belonging to up to 17.45 million KFC app members may have been exposed after an unauthorized party accessed a cloud analytics service operated by an external vendor. The figure represents the approximate number of members whose information is under review, not a c",
+      "source": "CyberPress"
+    },
+    {
+      "title": "The Cabal Teenage Hackers Leverage AI to Launch Sophisticated Cyberattacks",
+      "link": "https://cyberpress.org/the-cabal-teenage-hackers-leverage-ai/",
+      "pubDate": "2026-12-25T10:35:17+00:00",
+      "description": "A data extortion group calling itself The Cabal claimed responsibility for attacks on DoorDash, Bell Canada, Komatsu, Nestlé and Fnatic within weeks of surfacing in late November 2026. Security researchers at KELA assess that two of the group’s operators are teenagers and that AI-assisted automation",
+      "source": "CyberPress"
+    },
+    {
+      "title": "PartyLine Hackers Target 300+ Payment Pages in Global Card-Skimming Campaign",
+      "link": "https://cyberpress.org/partyline-hackers-target-300-payment-pages/",
+      "pubDate": "2026-12-25T10:23:08+00:00",
+      "description": "A card-skimming operation dubbed PartyLine planted malicious JavaScript on more than 300 payment pages across eight countries, according to a Guardio Labs investigation published December 24, 2026. The campaign reached portals that collect parking fines, utility bills, property taxes and social secu",
+      "source": "CyberPress"
+    },
+    {
+      "title": "Apple AirDrop Vulnerability Forces iPhones to Open Malicious PDF Files Automatically",
+      "link": "https://cyberpress.org/apple-airdrop-vulnerability/",
+      "pubDate": "2026-12-25T10:10:01+00:00",
+      "description": "Security researchers showed that an iPhone running iOS 27.3 could automatically accept and open a malicious PDF sent via AirDrop, even when receiving was set to Contacts Only. In the December 24 demonstration, the phone treated a nearby laptop as another device belonging to its owner. No one had to ",
+      "source": "CyberPress"
+    },
+    {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
       "pubDate": "2026-12-25T10:01:01+00:00",
       "description": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its co",
       "source": "The Hacker News"
+    },
+    {
+      "title": "Rsyslog OpenSSL Vulnerability Exposes Logging Servers to Log Manipulation",
+      "link": "https://cyberpress.org/rsyslog-openssl-vulnerability/",
+      "pubDate": "2026-12-25T10:00:10+00:00",
+      "description": "Rsyslog maintainers patched a vulnerability in the software’s OpenSSL network stream driver that could let unauthorized peers submit forged records to centralized logging servers. The flaw, tracked as GHSA-cgw2-vc9c-p4g9, affects versions through 8.2612.21 and was fixed in daily stable release 8.261",
+      "source": "CyberPress"
     },
     {
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
@@ -158,6 +214,13 @@
       "source": "SecurityWeek"
     },
     {
+      "title": "WhatsApp Business Accounts Hijacked Through Stolen Session Data Without OTP Verification",
+      "link": "https://cyberpress.org/whatsapp-business-accounts-hijacked/",
+      "pubDate": "2026-12-24T11:21:51+00:00",
+      "description": "A financially motivated intrusion campaign is targeting small and midsize businesses across Asia-Pacific, particularly Southeast Asia, using trojanized business documents to establish remote access on Windows endpoints. The operators then exfiltrate WhatsApp session artifacts and browser credentials",
+      "source": "CyberPress"
+    },
+    {
       "title": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
       "link": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/",
       "pubDate": "2026-12-24T11:15:00+00:00",
@@ -179,11 +242,25 @@
       "source": "Infosecurity Magazine"
     },
     {
+      "title": "Critical WordPress File Upload Flaws Let Hackers Execute PHP Code Without Authentication",
+      "link": "https://cyberpress.org/critical-wordpress-file-upload-flaws/",
+      "pubDate": "2026-12-24T09:55:13+00:00",
+      "description": "A threat operator has weaponized unrestricted file upload flaws across WordPress plugins to achieve unauthenticated remote code execution (RCE). Censys ARC researchers traced the campaign, observed from December 12 to December 23, 2026, to an OPNsense firewall on an Indonesian university network. Th",
+      "source": "CyberPress"
+    },
+    {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "pubDate": "2026-12-24T09:49:51+00:00",
       "description": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
       "source": "BleepingComputer"
+    },
+    {
+      "title": "Hackers Hijack Truck Drivers’ Phone Calls to Bypass Security Checks and Steal Cargo",
+      "link": "https://cyberpress.org/call-hijacking-enables-cargo-theft/",
+      "pubDate": "2026-12-24T09:48:42+00:00",
+      "description": "Hackers are targeting European freight companies with Android spyware that can divert truck drivers’ incoming calls, including the calls brokers use to verify carriers before releasing cargo. The spyware to a fake Windows fleet-tracking app and a phishing console that captures passwords and verifica",
+      "source": "CyberPress"
     },
     {
       "title": "SpaceX confirms it imposed speed limit that cut off Ukrainian drones, two months after Musk pointed to Washington",
@@ -197,13 +274,6 @@
       "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "pubDate": "2026-12-24T09:24:19+00:00",
       "description": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring m",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "pubDate": "2026-12-24T09:24:16+00:00",
-      "description": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vul",
       "source": "The Hacker News"
     },
     {
