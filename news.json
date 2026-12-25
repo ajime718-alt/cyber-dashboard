@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-25T18:32:58.228553+00:00",
+  "updated": "2026-12-25T19:33:46.489156+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "pubDate": "2026-12-25T18:28:52+00:00",
+      "description": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian univers",
+      "source": "The Hacker News"
+    },
     {
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
@@ -169,13 +176,6 @@
       "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
       "pubDate": "2026-12-24T14:09:37+00:00",
       "description": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead ",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "pubDate": "2026-12-24T14:06:20+00:00",
-      "description": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of",
       "source": "The Hacker News"
     },
     {
