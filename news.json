@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T12:28:55.319052+00:00",
-  "sources_ok": 10,
+  "updated": "2026-12-26T13:20:30.057234+00:00",
+  "sources_ok": 9,
   "sources_total": 10,
   "items": [
     {
@@ -11,46 +11,11 @@
       "source": "The Hacker News"
     },
     {
-      "title": "Hackers Leverage AI-Powered Offensive Frameworks to Accelerate Cyberattacks",
-      "link": "https://cyberpress.org/ai-powered-offensive-frameworks/",
-      "pubDate": "2026-12-26T07:57:13+00:00",
-      "description": "Internet-facing infrastructure associated with agentic offensive frameworks (AOFs) is staging established post-exploitation tradecraft, including Nmap, Nuclei, Mimikatz, and Cobalt Strike. ExtraHop Threat Labs analyzed Hunt.io open-directory telemetry captured between October 31 and November 30, 202",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Critical Adminer Vulnerability Allows Unauthenticated Attackers to Execute Remote Code on Servers",
-      "link": "https://cyberpress.org/critical-adminer-vulnerability/",
-      "pubDate": "2026-12-26T07:56:10+00:00",
-      "description": "Adminer, the PHP-based database management console, has patched a critical pre-authentication remote code execution (RCE) flaw that lets anyone who can reach its login page run arbitrary code on the underlying web server. Tracked as GHSA-ppcf-545x-q33p and rated 9.8 under CVSS 3.1, the NUL-byte inje",
-      "source": "CyberPress"
-    },
-    {
-      "title": "Coinbase Deposit Processing Bug Exploited to Steal an Estimated $85.6 Million",
-      "link": "https://cyberpress.org/coinbase-deposit-processing-bug/",
-      "pubDate": "2026-12-26T06:50:13+00:00",
-      "description": "Coinbase confirmed on December 25 that a threat actor exploited a defect in its deposit-processing software to siphon corporate funds. Chief Security Officer Jeff Lunglhofer said the exchange detected the anomaly on Christmas morning and deployed a patch. The company stated that the attacker did not",
-      "source": "CyberPress"
-    },
-    {
       "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
       "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "pubDate": "2026-12-26T06:46:11+00:00",
       "description": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10",
       "source": "The Hacker News"
-    },
-    {
-      "title": "Microsoft IIS Vulnerability Exploited to Compromise Over 110 Servers in Just 34 Hours",
-      "link": "https://cyberpress.org/microsoft-iis-vulnerability-2/",
-      "pubDate": "2026-12-26T06:32:42+00:00",
-      "description": "Multiple threat clusters breached 115 Microsoft Internet Information Services (IIS) servers across more than 80 organizations within 34 hours, weaponizing CVE-2026-142748, a pre-authentication remote code execution (RCE) flaw dubbed NemesIIS. Check Point Research telemetry recorded the first malicio",
-      "source": "CyberPress"
-    },
-    {
-      "title": "New Rekoobe Linux Backdoor Variant Uses Stealth Techniques for Encrypted Remote Access",
-      "link": "https://cyberpress.org/new-rekoobe-linux-backdoor/",
-      "pubDate": "2026-12-26T06:17:12+00:00",
-      "description": "A newly discovered Rekoobe variant has been dissected during a Linux incident response engagement. The implant is a 64-bit Executable and Linkable Format (ELF) binary derived from the open-source Tiny SHell backdoor. Its section header table has been stripped, probably to hinder disassembly. The mal",
-      "source": "CyberPress"
     },
     {
       "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
@@ -88,46 +53,11 @@
       "source": "BleepingComputer"
     },
     {
-      "title": "Bank of India Suspends Digital Banking Services Following Cybersecurity Incident",
-      "link": "https://cyberpress.org/bank-of-india-suspends-digital-banking-services/",
-      "pubDate": "2026-12-25T13:00:05+00:00",
-      "description": "Bank of India temporarily suspended several digital banking services on December 24 after detecting a suspected cybersecurity incident in its online banking transaction flow. The state-owned lender said login credentials belonging to a few customers may have been compromised. It halted fund transfer",
-      "source": "CyberPress"
-    },
-    {
       "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
       "link": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
       "pubDate": "2026-12-25T12:33:46+00:00",
       "description": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw appeared first on SecurityWeek",
       "source": "SecurityWeek"
-    },
-    {
-      "title": "Lazarus Hackers Deploy New BLINDINGCAN Backdoor in Windows Attacks",
-      "link": "https://cyberpress.org/lazarus-hackers-deploy-new-blindingcan-backdoor/",
-      "pubDate": "2026-12-25T11:20:22+00:00",
-      "description": "Lazarus hackers deployed a rewritten BLINDINGCAN backdoor on a Windows machine in Japan in November 2026, using a persistent Windows service to run the malware in memory. Gen Threat Labs traced the intrusion from the service that loaded the backdoor to the tools it deployed to record keystrokes, cap",
-      "source": "CyberPress"
-    },
-    {
-      "title": "KFC Japan Data Breach May Expose 17.45 Million Customers’ Personal Data and Prepaid Card PINs",
-      "link": "https://cyberpress.org/kfc-japan-data-breach/",
-      "pubDate": "2026-12-25T10:43:32+00:00",
-      "description": "KFC Japan says personal information belonging to up to 17.45 million KFC app members may have been exposed after an unauthorized party accessed a cloud analytics service operated by an external vendor. The figure represents the approximate number of members whose information is under review, not a c",
-      "source": "CyberPress"
-    },
-    {
-      "title": "The Cabal Teenage Hackers Leverage AI to Launch Sophisticated Cyberattacks",
-      "link": "https://cyberpress.org/the-cabal-teenage-hackers-leverage-ai/",
-      "pubDate": "2026-12-25T10:35:17+00:00",
-      "description": "A data extortion group calling itself The Cabal claimed responsibility for attacks on DoorDash, Bell Canada, Komatsu, Nestlé and Fnatic within weeks of surfacing in late November 2026. Security researchers at KELA assess that two of the group’s operators are teenagers and that AI-assisted automation",
-      "source": "CyberPress"
-    },
-    {
-      "title": "PartyLine Hackers Target 300+ Payment Pages in Global Card-Skimming Campaign",
-      "link": "https://cyberpress.org/partyline-hackers-target-300-payment-pages/",
-      "pubDate": "2026-12-25T10:23:08+00:00",
-      "description": "A card-skimming operation dubbed PartyLine planted malicious JavaScript on more than 300 payment pages across eight countries, according to a Guardio Labs investigation published December 24, 2026. The campaign reached portals that collect parking fines, utility bills, property taxes and social secu",
-      "source": "CyberPress"
     },
     {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
