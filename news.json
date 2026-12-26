@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-26T14:28:32.162462+00:00",
+  "updated": "2026-12-26T14:59:23.893759+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "pubDate": "2026-12-26T14:31:40+00:00",
+      "description": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -380,13 +387,6 @@
       "pubDate": "2026-12-23T18:15:10+00:00",
       "description": "Bipartisan leaders of the House Financial Services and Intelligence committees are urging 48 banking, payments, and digital asset trade groups to launch a \"cryptographic sprint\" toward post-quantum encryption. The post House leaders press financial industry on quantum-era encryption appeared first o",
       "source": "CyberScoop"
-    },
-    {
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "pubDate": "2026-12-23T17:40:49+00:00",
-      "description": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
