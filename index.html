@@ -8,6 +8,9 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <title>Cyber Security Dashboard ខ្មែរ</title>
   <link rel="manifest" href="manifest.json">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Khmer:wght@400;600;700;800&display=swap" rel="stylesheet">
   <script>
     (function () {
       var theme = localStorage.getItem('theme');
@@ -33,21 +36,31 @@
 </head>
 <body>
   <header class="header">
-    <h1>🛡️ ព័ត៌មាន Cyber Security សកល</h1>
-    <div class="header-meta">
-      <span id="last-updated">កំពុងផ្ទុក...</span>
-      <button id="refresh-btn" aria-label="ធ្វើបច្ចុប្បន្នភាព">🔄</button>
+    <div class="header-inner">
+      <div class="header-text">
+        <h1>🛡️ ព័ត៌មាន Cyber Security សកល</h1>
+        <div class="header-meta">
+          <span id="last-updated">កំពុងផ្ទុក...</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="theme-toggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="ប្តូរទៅរបៀបភ្លឺ">☀️ របៀបភ្លឺ</button>
+        <button id="refresh-btn" aria-label="ធ្វើបច្ចុប្បន្នភាព">🔄</button>
+      </div>
     </div>
-    <button id="theme-toggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="ប្តូរទៅរបៀបភ្លឺ">☀️ របៀបភ្លឺ</button>
   </header>
 
   <main class="container">
     <!-- Top 5 News Digest -->
     <section class="section">
-      <h2 class="section-title">📰 ព័ត៌មានទាំងអស់</h2>
+      <div class="section-head">
+        <h2 class="section-title">📰 ព័ត៌មានទាំងអស់</h2>
+        <input id="search-input" class="search-input" type="search" placeholder="🔍 ស្វែងរកព័ត៌មាន..." aria-label="ស្វែងរកព័ត៌មាន">
+      </div>
       <div id="news-list" class="news-list">
         <div class="loading">កំពុងទាញយកព័ត៌មាន...</div>
       </div>
+      <p id="no-results" class="no-results" hidden>រកមិនឃើញព័ត៌មានដែលត្រូវនឹងការស្វែងរកទេ</p>
     </section>
   </main>
 
@@ -56,5 +69,25 @@
   </footer>
 
   <script src="app.js"></script>
+  <script>
+    (function () {
+      var input = document.getElementById('search-input');
+      var list = document.getElementById('news-list');
+      var noResults = document.getElementById('no-results');
+      function filterNews() {
+        var q = input.value.trim().toLowerCase();
+        var cards = list.querySelectorAll('.news-card');
+        var visible = 0;
+        cards.forEach(function (card) {
+          var match = !q || card.textContent.toLowerCase().includes(q);
+          card.style.display = match ? '' : 'none';
+          if (match) visible++;
+        });
+        noResults.hidden = !(q && cards.length && visible === 0);
+      }
+      input.addEventListener('input', filterNews);
+      new MutationObserver(filterNews).observe(list, { childList: true });
+    })();
+  </script>
 </body>
 </html>
