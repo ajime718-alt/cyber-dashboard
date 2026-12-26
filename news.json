@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-26T15:27:17.727842+00:00",
+  "updated": "2026-12-26T15:57:38.291134+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "pubDate": "2026-12-26T15:32:34+00:00",
+      "description": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "source": "BleepingComputer"
+    },
     {
       "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
       "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
@@ -373,13 +380,6 @@
       "pubDate": "2026-12-23T18:49:38+00:00",
       "description": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
       "source": "Dark Reading"
-    },
-    {
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "pubDate": "2026-12-23T18:33:14+00:00",
-      "description": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "source": "BleepingComputer"
     },
     {
       "title": "House leaders press financial industry on quantum-era encryption",
