@@ -1,7 +1,7 @@
 {
-  "name": "Cyber Security Dashboard ខ្មែរ",
-  "short_name": "CyberKH",
-  "description": "Dashboard តាមដានព័ត៌មាន Cyber Security សកលលោកជាភាសាខ្មែរ",
+  "name": "Cybersecurity News Digest",
+  "short_name": "Cyber News",
+  "description": "Cybersecurity News Digest ជាភាសាខ្មែរ",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0e27",
