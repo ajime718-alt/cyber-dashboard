@@ -1,8 +1,15 @@
 {
-  "updated": "2026-12-26T09:03:40.964955+00:00",
+  "updated": "2026-12-26T09:59:15.270570+00:00",
   "sources_ok": 10,
   "sources_total": 10,
   "items": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "pubDate": "2026-12-26T08:47:44+00:00",
+      "description": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain p",
+      "source": "The Hacker News"
+    },
     {
       "title": "Hackers Leverage AI-Powered Offensive Frameworks to Accelerate Cyberattacks",
       "link": "https://cyberpress.org/ai-powered-offensive-frameworks/",
@@ -148,13 +155,6 @@
       "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "pubDate": "2026-12-25T06:09:38+00:00",
       "description": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered listing carried fresh signatures that verify against",
-      "source": "The Hacker News"
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "pubDate": "2026-12-25T05:46:28+00:00",
-      "description": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher ",
       "source": "The Hacker News"
     },
     {
